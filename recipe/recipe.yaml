@@ -17,7 +17,7 @@ source:
   sha256: b98fcd900462291fe5ed5b9f9f2c64f221ef20122c118560746aaba2b197cb17
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script:
     env:
@@ -46,7 +46,7 @@ tests:
         - "*"
 
 about:
-  summary: TensorDict is a pytorch dedicated tensor container.
+  summary: "A dict[str, torch.Tensor] that behaves like one tensor, and TensorClass: typed, batched dataclasses that compile."
   license: MIT
   license_file: LICENSE
   description: |
@@ -85,9 +85,9 @@ about:
 
     [_streamlit-conda-forger-app]: https://sugatoray-conda-forger.streamlit.app/
 
-  homepage: https://github.com/pytorch-labs/tensordict
-  repository: https://github.com/pytorch-labs/tensordict
-  documentation: https://pytorch-labs.github.io/tensordict/
+  homepage: https://github.com/pytorch/tensordict
+  repository: https://github.com/pytorch/tensordict
+  documentation: https://docs.pytorch.org/tensordict/stable/
 
 extra:
   recipe-maintainers:
