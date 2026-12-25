@@ -3,15 +3,15 @@ About tensordict-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/tensordict-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/pytorch-labs/tensordict
+Home: https://github.com/pytorch/tensordict
 
 Package license: MIT
 
-Summary: TensorDict is a pytorch dedicated tensor container.
+Summary: A dict[str, torch.Tensor] that behaves like one tensor, and TensorClass: typed, batched dataclasses that compile.
 
-Development: https://github.com/pytorch-labs/tensordict
+Development: https://github.com/pytorch/tensordict
 
-Documentation: https://pytorch-labs.github.io/tensordict/
+Documentation: https://docs.pytorch.org/tensordict/stable/
 
 `TensorDict` is a dictionary-like class that inherits properties from tensors,
 such as indexing, shape operations, casting to device or point-to-point communication
