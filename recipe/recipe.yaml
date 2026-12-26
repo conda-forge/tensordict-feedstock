@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tensordict
-  version: "0.16.1"
+  version: "0.16.2"
 
 package:
   name: ${{ name|lower }}
@@ -14,10 +14,10 @@ source:
   # Once the source is added there, change the recipe to build with
   # the source from PyPI.
   url: https://github.com/pytorch/tensordict/archive/v${{ version }}.tar.gz
-  sha256: b98fcd900462291fe5ed5b9f9f2c64f221ef20122c118560746aaba2b197cb17
+  sha256: b0215de6d86c168c5ed14f9d5c64c0c5871d3179a16e2b50b1a2c3829e450f21
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script:
     env:
