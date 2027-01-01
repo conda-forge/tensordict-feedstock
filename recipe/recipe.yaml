@@ -17,7 +17,7 @@ source:
   sha256: acaa1a108498c5032cb6313b1a8fb9054b7b32dd1f736f86c2742cbed9119ac4
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script:
     env:
@@ -34,7 +34,6 @@ requirements:
     - pytorch >=2.11.0
     - numpy
     - cloudpickle
-    - pyvers >=0.2.0,<0.3.0
 
 tests:
   - python:
