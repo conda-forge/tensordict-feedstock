@@ -17,7 +17,7 @@ source:
   sha256: acaa1a108498c5032cb6313b1a8fb9054b7b32dd1f736f86c2742cbed9119ac4
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script:
     env:
